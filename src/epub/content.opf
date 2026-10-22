@@ -30,40 +30,59 @@
 		<meta property="schema:accessibilitySummary">This publication conforms to WCAG 2.2 Level AA.</meta>
 		<dc:title id="title">Brothers in the West</dc:title>
 		<meta property="file-as" refines="#title">Brothers in the West</meta>
-		<dc:subject id="subject-1">SUBJECT_1</dc:subject>
-		<dc:subject id="subject-2">SUBJECT_2</dc:subject>
+		<dc:subject id="subject-1">Frontier and pioneer life--West (U.S.)--Fiction</dc:subject>
+		<dc:subject id="subject-2">Brothers--Fiction</dc:subject>
+		<dc:subject id="subject-3">Death--Fiction</dc:subject>
+		<dc:subject id="subject-4">Pregnancy--Fiction</dc:subject>
+		<dc:subject id="subject-5">Fiction--Religious aspects--Catholic Church</dc:subject>
+		<dc:subject id="subject-6">Survival--Fiction</dc:subject>
+		<dc:subject id="subject-7">Kidnapping--Fiction</dc:subject>
+		<dc:subject id="subject-8">Love--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
-		<meta property="term" refines="#subject-1">SUBJECT_1_LCSH_ID</meta>
+		<meta property="term" refines="#subject-1">sh2008104197</meta>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
-		<meta property="term" refines="#subject-2">SUBJECT_2_LCSH_ID</meta>
-		<meta property="schema:genre">TAG</meta>
-		<meta property="schema:abstract">ABSTRACT</meta>
+		<meta property="term" refines="#subject-2">sh2007101952</meta>
+		<meta property="authority" refines="#subject-3">LCSH</meta>
+		<meta property="term" refines="#subject-3">sh2008102068</meta>
+		<meta property="authority" refines="#subject-4">LCSH</meta>
+		<meta property="term" refines="#subject-4">sh2010108027</meta>
+		<meta property="authority" refines="#subject-5">LCSH</meta>
+		<meta property="term" refines="#subject-5">sh2019003335</meta>
+		<meta property="authority" refines="#subject-6">LCSH</meta>
+		<meta property="term" refines="#subject-6">sh2010114096</meta>
+		<meta property="authority" refines="#subject-7">LCSH</meta>
+		<meta property="term" refines="#subject-7">sh2008106302</meta>
+		<meta property="authority" refines="#subject-8">LCSH</meta>
+		<meta property="term" refines="#subject-8">sh2020006342</meta>
+		<meta property="schema:genre">Fiction</meta>
+		<meta id="collection-1" property="belongs-to-collection">Harper Novel Prize Winners</meta>
+		<meta property="collection-type" refines="#collection-1">series</meta>
+		<meta property="group-position" refines="#collection-1">5</meta>
+		<meta property="schema:abstract">Two brothers and a young woman travel through desolate, uncharted territory and learn how to start a new life together.</meta>
 		<dc:description>
-			DESCRIPTION
+			&lt;p&gt;David and Charles are free spirits who live and breathe nature, two men who have nothing besides each other and the thrill of experiencing the richness of wildlife and the landscape that surrounds them. Their contact with civilization is scarce, serving only as a means to replenish their supplies, use whatever they have in hand in the occasional pleasure or transaction, and invest their energy in less intensive ways before going back to the wild.&lt;/p&gt;
+			&lt;p&gt;One fateful day leads the brothers to meet Jean Grosjean, a struggling French immigrant, and Karin, the young woman under his care who is both thankful and repulsed by the life she has to share with Jean, being saved from experiencing the harsh life of a neglected orphan only to spend her days alongside a man full of bitterness and paranoia who she could never fall in love with. After several visits to Jean’s home to enjoy the company of the peculiar duo and bring food to their table, David and Charles do something that would forever change the lives of everyone involved: kidnap Karin under the cover of night to free her from her captivity and allow David’s feelings for Karin to develop in their own natural way without being concerned about any potential hostility or reprisal. The brothers successfully escape with Karin, despite her initial refusal, but Jean Grosjean vows to have his revenge and to reclaim the love that has been cruelly snatched away from him.&lt;/p&gt;
+			&lt;p&gt;&lt;i&gt;Brothers in the West&lt;/i&gt; is &lt;a href="https://standardebooks.org/ebooks/robert-raynolds"&gt;Robert Raynolds’&lt;/a&gt; first published novel. It won the &lt;a href="https://standardebooks.org/collections/harper-novel-prize-winners"&gt;Harper Novel Prize&lt;/a&gt; in 1931, as it explores the different forms of passion that can exist between men and women across various stages in life and how their chances to survive in the wild are built on past experiences, on knowing when or not to adapt to ever-changing circumstances, and on how tragedy and good fortune can both bring together and separate people in unexpected ways.&lt;/p&gt;
 		</dc:description>
-		<dc:language>LANG</dc:language>
+		<dc:language>en-US</dc:language>
 		<dc:source>TRANSCRIPTION_URL</dc:source>
-		<dc:source>PAGE_SCANS_URL</dc:source>
+		<dc:source>https://archive.org/details/brothersinwest0000robe</dc:source>
 		<meta property="schema:wordCount">WORD_COUNT</meta>
 		<meta property="schema:educationalLevel">READING_EASE</meta>
-		<link href="EBOOK_WIKI_URL" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/robert-raynolds_brothers-in-the-west" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author">Robert Raynolds</dc:creator>
 		<meta property="file-as" refines="#author">Raynolds, Robert</meta>
-		<meta property="schema:alternateName" refines="#author">CONTRIBUTOR_FULL_NAME</meta>
-		<link href="CONTRIBUTOR_WIKI_URL" refines="#author" rel="schema:sameAs"/>
-		<link href="CONTRIBUTOR_NACOAF_URI" refines="#author" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/no2001008764.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
-		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
-		<link href="COVER_ARTIST_WIKI_URL" refines="#artist" rel="schema:sameAs"/>
-		<link href="COVER_ARTIST_NACOAF_URI" refines="#artist" rel="schema:sameAs"/>
+		<dc:contributor id="artist">William Henry Holmes</dc:contributor>
+		<meta property="file-as" refines="#artist">Holmes, William Henry</meta>
+		<link href="https://en.wikipedia.org/wiki/William_Henry_Holmes" refines="#artist" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/n82130691.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">TRANSCRIBER_1_NAME</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">TRANSCRIBER_1_SORT</meta>
-		<link href="TRANSCRIBER_1_URL" refines="#transcriber-1" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">TRANSCRIBER_2_NAME</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">TRANSCRIBER_2_SORT</meta>
@@ -73,8 +92,8 @@
 		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
 		<link href="https://www.pgdp.net/" refines="#transcriber-3" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">PRODUCER_NAME</dc:contributor>
-		<meta property="file-as" refines="#producer-1">PRODUCER_SORT</meta>
+		<dc:contributor id="producer-1">Sergio Tellez</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Tellez, Sergio</meta>
 		<link href="PRODUCER_URL" refines="#producer-1" rel="schema:url"/>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>

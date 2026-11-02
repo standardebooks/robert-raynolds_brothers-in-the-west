@@ -65,7 +65,6 @@
 			&lt;p&gt;&lt;i&gt;Brothers in the West&lt;/i&gt; is &lt;a href="https://standardebooks.org/ebooks/robert-raynolds"&gt;Robert Raynolds’&lt;/a&gt; first published novel. It won the &lt;a href="https://standardebooks.org/collections/harper-novel-prize-winners"&gt;Harper Novel Prize&lt;/a&gt; in 1931, as it explores the different forms of passion that can exist between men and women across various stages in life and how their chances to survive in the wild are built on past experiences, on knowing when or not to adapt to ever-changing circumstances, and on how tragedy and good fortune can both bring together and separate people in unexpected ways.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-US</dc:language>
-		<dc:source>TRANSCRIPTION_URL</dc:source>
 		<dc:source>https://archive.org/details/brothersinwest0000robe</dc:source>
 		<meta property="schema:wordCount">WORD_COUNT</meta>
 		<meta property="schema:educationalLevel">READING_EASE</meta>
@@ -81,25 +80,14 @@
 		<link href="https://en.wikipedia.org/wiki/William_Henry_Holmes" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n82130691.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">TRANSCRIBER_1_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">TRANSCRIBER_1_SORT</meta>
-		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-2">TRANSCRIBER_2_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-2">TRANSCRIBER_2_SORT</meta>
-		<link href="TRANSCRIBER_2_URL" refines="#transcriber-2" rel="schema:url"/>
-		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-3">Distributed Proofreaders</dc:contributor>
-		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
-		<link href="https://www.pgdp.net/" refines="#transcriber-3" rel="schema:url"/>
-		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">Sergio Tellez</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Tellez, Sergio</meta>
-		<link href="PRODUCER_URL" refines="#producer-1" rel="schema:url"/>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">mrk</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">pfr</meta>
+		<meta property="role" refines="#producer-1" scheme="marc:relators">trc</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">tyg</meta>
 	</metadata>
 	<manifest>

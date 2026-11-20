@@ -75,6 +75,7 @@
 		<meta property="file-as" refines="#author">Raynolds, Robert</meta>
 		<link href="https://id.loc.gov/authorities/names/no2001008764.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
+		<meta property="role" refines="#author" scheme="marc:relators">dto</meta>
 		<dc:contributor id="artist">William Henry Holmes</dc:contributor>
 		<meta property="file-as" refines="#artist">Holmes, William Henry</meta>
 		<link href="https://en.wikipedia.org/wiki/William_Henry_Holmes" refines="#artist" rel="schema:sameAs"/>

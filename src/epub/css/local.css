@@ -93,3 +93,10 @@ section[epub|type~="epigraph"] > *{
 	display: none;
 }
 /* End verse */
+
+/* Book Specific CSS */
+#dedication b{
+	font-size: larger;
+	line-height: 2;
+}
+/* End book specific CSS */

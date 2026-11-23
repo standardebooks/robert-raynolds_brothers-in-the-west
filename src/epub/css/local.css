@@ -99,4 +99,8 @@ section[epub|type~="epigraph"] > *{
 	font-size: larger;
 	line-height: 2;
 }
+
+[epub|type~="dedication"]{
+	font-style: italic;
+}
 /* End book specific CSS */
